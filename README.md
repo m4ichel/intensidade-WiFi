@@ -154,4 +154,4 @@ void loop() {
 
 ## Vídeo do funcionamento
 
-[[https://www.youtube.com/watch?v=dQw4w9WgXcQ](https://www.youtube.com/watch?v=dQw4w9WgXcQ)](https://youtube.com/shorts/qexWFsSjRIg)
+[https://youtube.com/shorts/qexWFsSjRIg](https://youtube.com/shorts/qexWFsSjRIg)
